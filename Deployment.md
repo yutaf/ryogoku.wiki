@@ -6,13 +6,13 @@ $ cd Dropbox/develop/tools/php-sample/
 
 ## Config
 
-Checkout the base branch like `develop` (git-flow), `master` (github-flow) or any branch that will be merged into others or folked from because we will use the config files at all the branches to deploy.  
+Checkout the base branch like `develop` (git-flow), `master` (github-flow) or any branch that will be merged into others or folked from because we are going to commit the config files on current branch later.  
 
 ```
 $ git checkout develop
 ```
 
-After that, create ryogoku.conf file by this command
+After that, create config files by this command
 
 ```
 $ ryogoku init
@@ -49,7 +49,7 @@ umask 002
 
 Please read [[Configuration]] for more detail.  
 
-Commit it After filling.  
+Commit it After finishing filling.  
 
 ```
 $ git add ryogoku.conf
