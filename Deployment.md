@@ -25,6 +25,8 @@ Then lines like below are outputted to the stdout.
   ○ create /Users/yutaf/Dropbox/develop/tools/php-sample/rsync-exclude
 ```
 
+We are going to edit these files.  
+
 #### ryogoku.conf
 
 We are going to set up deployment settings by this file.  
