@@ -1,7 +1,7 @@
 First of all, we move to the git working directory to deploy.  
 
 ```
-$ cd Dropbox/develop/tools/sample-app/
+$ cd ~/Dropbox/develop/tools/sample-app/
 ```
 
 ## Config
