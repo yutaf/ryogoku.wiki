@@ -35,27 +35,30 @@ It has to be surrounded with brackets.
 
 ## Directives
 
-### user (optional), host
+### user (optional)
 
-ssh user & host of deployment host or webhook.  
+ssh user
+
+### host
+
 There's two way of setting.
 
-1.
+1. ip or domain  
+ In this case, we must specify `user` directive.  
+ 
+ ```
+ user deploy
+ host 128.199.170.128 128.199.244.193
+ ```
+ 
+ This means deployment to `deploy@128.199.170.128`, `deploy@128.199.244.193`
 
-```
-user deploy
-host 128.199.170.128 128.199.244.193
-```
-
-In this case, you will deploy to deploy@128.199.170.128, deploy@128.199.244.193 hosts.
-
-2.
-
-```
-host deploy@128.199.170.128 john@128.199.244.193
-```
-
-In this case, You don't need `user` directive.
+2. user@host  
+ In this case, we don't need `user` directive.
+ 
+ ```
+ host deploy@128.199.170.128 john@128.199.244.193
+ ```
 
 ### src (optional)
 
