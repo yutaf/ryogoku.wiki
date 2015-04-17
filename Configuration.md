@@ -1,7 +1,5 @@
-## Configuration
-
 We need `ryogoku.conf` in the git repository root.  
-It is like this.  
+A sample is here.  
 
 ```
 [prod]
