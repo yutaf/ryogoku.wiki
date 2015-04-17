@@ -73,14 +73,17 @@ path /var/www/html
 
 ### ref (optional)
 
-When specified, indicated revision files are extracted.  
-If specified in command line, command line's value precedes config one.  
-Neither specified, it is set to `HEAD`.
+When specified, indicated revision files are deployed.  
+
+We can also pass this by command argument.  
+Please note that command argument precedes config one.  
+
+Neither specified, it is set to the current branch's `HEAD`.
 
 ### umask (optional)
 
-Sets umask before extracting source files.  
-If you use this directive, you should add same umask value to all envs in config.  
+Sets umask before exporting deployment files from git.  
+When we use this directive, we remember to add umask directive with same value to all envs.  
 Or permissions are going to be random by each files.
 
 ### rsync-option (optional)
@@ -100,13 +103,13 @@ rsync-exclude .deploy/rsync-exclude
 
 ### pre-rsync (optional)
 
-You can execute commands or scripts to the extracted files before rsync.  
+We can execute commands or scripts to files exported from git before rsync.  
 The commands or scripts are executed at the directory root,  
 which is relatively as same as the git repository root.  
 You can use `&&` operator for multiple commands or scripts.
 
 ```
-pre-rsync ./bin/pre-rsync
+pre-rsync ./bin/pre-rsync && ./bin/pre-rsync.prod
 ```
 
 ### post-deploy (optional)
