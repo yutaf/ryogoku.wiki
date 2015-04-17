@@ -25,11 +25,6 @@ Then lines like below are outputted to the stdout.
   ○ create /Users/yutaf/Dropbox/develop/tools/php-sample/rsync-exclude
 ```
 
-#### rsync-exclude  
-`rsync-exclude` file is used as the argument for rsync's `--exclude-from=`.  
-You can indicate files excluded from syncing by it.  
-If you would like to know more about it, please check rsync's man page or other web pages.
-
 #### ryogoku.conf
 
 We are going to set up deployment settings by this file.  
@@ -50,6 +45,11 @@ umask 002
 Please read [[Configuration]] for more detail.  
 
 Commit it After finishing filling.  
+
+#### rsync-exclude  
+`rsync-exclude` file is used as the argument for rsync's `--exclude-from=`.  
+You can indicate files excluded from syncing by it.  
+If you would like to know more about it, please check rsync's man page or other web pages.
 
 ```
 $ git add ryogoku.conf
