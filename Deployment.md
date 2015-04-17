@@ -46,16 +46,74 @@ umask 002
 
 Please read [[Configuration]] for more detail.  
 
-Commit it After finishing filling.  
-
-#### rsync-exclude  
-`rsync-exclude` file is used as the argument for rsync's `--exclude-from=`.  
-You can indicate files excluded from syncing by it.  
-If you would like to know more about it, please check rsync's man page or other web pages.
+Commit it After all settings have done.  
 
 ```
 $ git add ryogoku.conf
 $ git commit
 ```
 
+#### rsync-exclude  
+`rsync-exclude` file is used as the argument for rsync's `--exclude-from=`.  
+You can indicate files excluded from syncing by it.  
+If you would like to know more about it, please check rsync's man page or other web pages.  
+
+We also need to commit this.  
+
+```
+$ git add rsync-exclude
+$ git commit
+```
+
 ## Deployment
+
+We have completed all settings at the former part, So let's deploy.  
+But remember to checkout the branch to deploy before starting if the current branch is not the one.  
+
+```
+$ git checkout release
+```
+
+And this branch done not have the config files yet if we followed the former part.  
+We need to merge with previous branch or cherry-pick the commits.  
+
+```
+$ git merge develop
+```
+
+Ok, we have really done this time.  
+Let's deployment started.  
+Remember we specified `stage` as the env value.  
+
+```
+$ ryogoku stage
+```
+
+Then the deployment gets started.  
+
+## Variations
+
+#### Dry Run
+
+Add `-n` or `--dry-run` option If you want to see what files are going to be transfered.  
+
+```
+$ ryogoku -n stage
+```
+
+#### Specify revision
+
+You can pass any git revisions like hash, tag, branch, and reflog.  
+
+```
+$ ryogoku prod HEAD^^
+```
+```
+$ ryogoku prod b7ea7b3
+```
+```
+$ ryogoku prod 1.1.2
+```
+```
+$ ryogoku prod origin/develop
+```
