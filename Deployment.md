@@ -18,7 +18,7 @@ After that, create config files by this command
 $ ryogoku init
 ```
 
-Then lines like below are outputted to our stdout.
+Then lines like below are outputted to the stdout.
 
 ```
   ○ create /Users/yutaf/Dropbox/develop/tools/php-sample/ryogoku.conf
