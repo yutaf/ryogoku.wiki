@@ -2,7 +2,7 @@
 
 Welcome to the ryogoku wiki, following these pages in order should get you familiar with the deployment process, and usage of ryogoku.
 
- - [[Deployment]]
+ - [[Getting Started|Getting-Started]]
  - [[Configuration]]
  - [[Dry Run|Dry-Run]]
  - [[Rollbacks]]
