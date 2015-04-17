@@ -31,7 +31,7 @@ We are going to edit these files.
 
 We are going to set up deployment settings by this file.  
 The directive fields are blank at first.  
-So we gonna fill in it like below.  
+Let's fill in it.  
 
 ```
 [stage]
