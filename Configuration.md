@@ -1,6 +1,7 @@
 ## Configuration
 
-Locate ryogoku.conf in the git repository root
+We need `ryogoku.conf` in the git repository root.  
+It is like this.  
 
 ```
 [prod]
@@ -22,6 +23,15 @@ pre-rsync ./bin/pre-rsync
 post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
 ```
+
+Config consists of two levels.  
+`env` and `directive`.  
+
+## Env
+
+env is made from a bunch of directives for deployment.  
+It is specified like `[prod]` or `[stage]` in the sample above.  
+It has to be surrounded with brackets.  
 
 ## Directives
 
