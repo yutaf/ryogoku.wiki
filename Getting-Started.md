@@ -30,7 +30,7 @@ We are going to edit these files.
 #### ryogoku.conf
 
 We specify deployment settings by this file.  
-Each `directive` fields are blank at first.  
+The `env` value is false and each `directive` fields are blank at first.  
 
 ```
 [env]
@@ -45,11 +45,12 @@ post-deploy
 umask 
 ```
 
-Let's fill in it.  
+Let's revise or fill in it.  
 
 ```
 [stage]
-host jimmy@128.199.170.128 jimmy@128.199.244.193
+user jimmy
+host 128.199.170.128 128.199.244.193
 src build/
 path /var/www/html
 ref origin/develop
@@ -58,9 +59,10 @@ post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
 ```
 
+We specified `env` value as 'stage' and filled in each `directive` fields.  
 Please read [[Configuration]] for further details.  
 
-Commit it After all settings have done.  
+Then we commit it.  
 
 ```
 $ git add ryogoku.conf
