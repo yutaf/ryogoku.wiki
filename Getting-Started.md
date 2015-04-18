@@ -44,7 +44,7 @@ post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
 ```
 
-Please read [[Configuration]] for more detail.  
+Please read [[Configuration]] for further details.  
 
 Commit it After all settings have done.  
 
