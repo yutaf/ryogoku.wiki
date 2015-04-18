@@ -6,7 +6,7 @@ $ cd ~/Dropbox/develop/tools/sample-app/
 
 ## Config
 
-Checkout the base branch like `develop` (git-flow), `master` (github-flow) or any branch that will be merged into others or folked from because we are going to commit the config files on current branch later.  
+Checkout the base branch like `develop` (git-flow), `master` (github-flow) or any branch that will be merged into others or folked from because we are going to commit the config files later.  
 
 ```
 $ git checkout develop
@@ -18,7 +18,7 @@ After that, we create config files by this command
 $ ryogoku init
 ```
 
-Then lines like below are outputted to the stdout.
+Then below lines are outputted to the stdout.
 
 ```
   ○ create /Users/yutaf/Dropbox/develop/tools/sample-app/ryogoku.conf
@@ -29,8 +29,22 @@ We are going to edit these files.
 
 #### ryogoku.conf
 
-We are going to set up deployment settings by this file.  
-The directive fields are blank at first.  
+We specify deployment settings by this file.  
+Each `directive` fields are blank at first.  
+
+```
+[env]
+user 
+host 
+src 
+path 
+ref 
+rsync-option 
+pre-rsync 
+post-deploy 
+umask 
+```
+
 Let's fill in it.  
 
 ```
