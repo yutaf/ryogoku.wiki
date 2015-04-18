@@ -59,7 +59,7 @@ post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
 ```
 
-We specified `env` value as 'stage' and filled in each `directive` fields.  
+We specified `env` value as 'stage' and filled in each `directive` fields and removed some unnecessaries.  
 Please read [[Configuration]] for further details.  
 
 Then we commit it.  
