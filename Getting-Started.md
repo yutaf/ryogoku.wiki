@@ -95,7 +95,7 @@ Then the deployment begins.
 
 #### Dry Run
 
-Add `-n` or `--dry-run` option If you want to see what files are going to be transfered.  
+Pass `-n` or `--dry-run` option If you want to see what files are going to be transfered.  
 
 ```
 $ ryogoku -n stage
