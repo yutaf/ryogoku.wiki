@@ -12,7 +12,7 @@ Checkout the base branch like `develop` (git-flow), `master` (github-flow) or an
 $ git checkout develop
 ```
 
-After that, create config files by this command
+After that, we create config files by this command
 
 ```
 $ ryogoku init
@@ -58,7 +58,7 @@ $ git commit
 You can indicate files excluded from syncing by it.  
 If you would like to know more about it, please check rsync's man page or other web pages.  
 
-We also need to commit this.  
+We need to commit it too.  
 
 ```
 $ git add rsync-exclude
@@ -67,29 +67,29 @@ $ git commit
 
 ## Deployment
 
-We have completed all settings at the former part, So let's deploy.  
-But remember to checkout the branch to deploy before starting if the current branch is not the one.  
+We have completed all the settings at the former part, So let's deploy.  
+But remember to checkout the branch you want to deploy before starting if the current branch is not the one.  
 
 ```
 $ git checkout release
 ```
 
-And this branch done not have the config files yet if we followed the former part.  
-We need to merge with previous branch or cherry-pick the commits.  
+And this branch does not have the config files yet if we followed the former part.  
+So we need to merge with previous branch or cherry-pick the commits.  
 
 ```
 $ git merge develop
 ```
 
-Ok, we have really done this time.  
-Let's deployment started.  
-Remember we specified `stage` as the env value.  
+OK, we have really done this time.  
+Let's get deployment started.  
+Remember we specified `stage` as the env value in the config.  
 
 ```
 $ ryogoku stage
 ```
 
-Then the deployment gets started.  
+Then the deployment begins.  
 
 ## Variations
 
