@@ -30,7 +30,7 @@ We are going to edit these files.
 #### ryogoku.conf
 
 We specify deployment settings by this file.  
-The `env` value is false and each `directive` fields are blank at first.  
+`env` value is false and each `directive` fields are blank at first.  
 
 ```
 [env]
