@@ -95,7 +95,8 @@ rsync-option -rlpDvcK
 ### rsync-exclude (optional)
 
 This is the argument for rsync's `--exclude-from=`  
-If this directive is not specified, ryogoku searches default path; `REPOSITORY-ROOT/rsync-exclude`
+If this directive is specified, ryogoku searches for specified file from git repository root.  
+If not specified, ryogoku searches default path; `REPOSITORY-ROOT/rsync-exclude`
 
 ```
 rsync-exclude .deploy/rsync-exclude
