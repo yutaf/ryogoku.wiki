@@ -21,8 +21,8 @@ $ ryogoku init
 Then below lines are outputted to the stdout.
 
 ```
-  ○ create /Users/yutaf/Dropbox/develop/tools/sample-app/ryogoku.conf
-  ○ create /Users/yutaf/Dropbox/develop/tools/sample-app/rsync-exclude
+  ○ create ryogoku.conf
+  ○ create rsync-exclude
 ```
 
 We are going to edit these files.  
