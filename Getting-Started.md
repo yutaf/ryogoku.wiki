@@ -53,7 +53,7 @@ user jimmy
 host 128.199.170.128 128.199.244.193
 src build/
 path /var/www/html
-ref origin/develop
+ref develop
 pre-rsync ./bin/pre-rsync
 post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
@@ -131,5 +131,5 @@ $ ryogoku prod b7ea7b3
 $ ryogoku prod 1.1.2
 ```
 ```
-$ ryogoku prod origin/develop
+$ ryogoku prod develop
 ```
