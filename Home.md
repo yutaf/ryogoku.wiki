@@ -6,4 +6,4 @@ Welcome to the ryogoku wiki, following these pages in order should get you famil
  - [[Update]]
  - [[Configuration]]
  - [[Dry Run|Dry-Run]]
- - [[Rollbacks]]
+ - [[Revert]]
