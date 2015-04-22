@@ -12,13 +12,13 @@ Checkout the base branch like `develop` (git-flow), `master` (github-flow) or an
 $ git checkout develop
 ```
 
-After that, we create config files by this command
+After that, we create config files by `init` command
 
 ```
 $ ryogoku init
 ```
 
-Then below lines are outputted to the stdout.
+Then these lines are outputted to the stdout.
 
 ```
   ○ create ryogoku.conf
@@ -30,7 +30,9 @@ We are going to edit these files.
 #### ryogoku.conf
 
 We specify deployment settings by this file.  
-`env` value is false and each `directive` fields are blank at first.  
+Please read [[Configuration]] for further details about it.  
+
+At first `env` is supplied temporarily and `directive` fields are blank.  
 
 ```
 [env]
@@ -45,7 +47,7 @@ post-deploy
 umask 
 ```
 
-Let's revise or fill in it.  
+Let's revise and fill in it.  
 
 ```
 [stage]
@@ -59,8 +61,9 @@ post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
 ```
 
-We specified `env` value as 'stage' and filled in each `directive` fields and removed some unnecessaries.  
-Please read [[Configuration]] for further details.  
+We specified `env` value as **stage**,  
+filled in each `directive` fields,  
+and removed some unnecessaries.  
 
 Then we commit it.  
 
