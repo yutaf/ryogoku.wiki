@@ -55,7 +55,7 @@ user jimmy
 host 128.199.170.128 128.199.244.193
 src build/
 path /var/www/html
-ref develop
+ref release
 pre-rsync ./bin/pre-rsync
 post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.stage.sh
 umask 002
@@ -72,10 +72,19 @@ $ git add ryogoku.conf
 $ git commit
 ```
 
-#### rsync-exclude  
-`rsync-exclude` file is used as the argument for rsync's `--exclude-from=`.  
-You can indicate files excluded from syncing by it.  
-If you would like to know more about it, please check rsync's man page or other web pages.  
+#### rsync-exclude (optional)  
+`rsync-exclude` is a file to indicate excluded files from deployment.  
+So, it is unnecessary if we want to deploy all files.  
+
+It is used as the argument for rsync's `--exclude-from=`.  
+Please check `rsync` for further detail.  
+
+We edited it as below this time.  
+
+```
+.*
+src
+```
 
 We need to commit it too.  
 
@@ -87,7 +96,7 @@ $ git commit
 ## Deployment
 
 We have completed all the settings at the former part, So let's deploy.  
-But remember to checkout the branch you want to deploy before starting if the current branch is not the one.  
+But remember to checkout the branch you want to deploy if the current branch is not the one.  
 
 ```
 $ git checkout release
