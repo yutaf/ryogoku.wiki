@@ -7,3 +7,4 @@ Welcome to the ryogoku wiki, following these pages in order should get you famil
  - [[Configuration]]
  - [[Dry Run|Dry-Run]]
  - [[Revert]]
+ - [[Exit Statuses|Exit-Statuses]]
