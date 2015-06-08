@@ -123,3 +123,7 @@ You can use `&&` operator for multiple commands or scripts.
 post-deploy /var/www/myapp.com/update.sh && /var/www/myapp.com/update.master.sh
 ```
 
+### execute_in_current_dir (optional)
+
+When specified, whole ryogoku deployment process will be executed in the current directory, not in the temporary cloned directory.  
+I think this could be useful when we want to use the build source in ci server for deployment.  
