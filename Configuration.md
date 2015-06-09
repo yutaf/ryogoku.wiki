@@ -126,5 +126,6 @@ post-deploy /var/www/myapp.com/update.sh && /var/www/myapp.com/update.master.sh
 ### execute_in_current_dir (optional)
 
 When you put valule to this directive, whole ryogoku deployment process will be executed in the current directory, not in the temporary cloned directory.  
+This directive is equal to `--current` option.  
 **NOTICE : This brings destructive changes to your local repository if you execute in local.**  
 I think this would be useful when we want to deploy the build sources in ci server.  
