@@ -116,7 +116,7 @@ pre-rsync ./bin/pre-rsync && ./bin/pre-rsync.prod
 ### post-deploy (optional)
 
 executes commands or scripts to the deployment hosts after rsync.  
-They are executed in indicated `path`.  
+They are executed at indicated `path`.  
 You can use `&&` operator for multiple commands or scripts.
 
 ```
