@@ -113,6 +113,16 @@ You can use `&&` operator for multiple commands or scripts.
 pre-rsync ./bin/pre-rsync && ./bin/pre-rsync.prod
 ```
 
+### pre-deploy (optional)
+
+executes commands or scripts to the deployment hosts pre rsync.  
+They are executed at indicated `path`.  
+You can use `&&` operator for multiple commands or scripts.
+
+```
+pre-deploy /var/www/myapp.com/foo.sh && /var/www/myapp.com/symlink.sh
+```
+
 ### post-deploy (optional)
 
 executes commands or scripts to the deployment hosts after rsync.  
