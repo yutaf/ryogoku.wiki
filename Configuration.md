@@ -3,6 +3,7 @@ A sample is here.
 
 ```
 [prod]
+key /path/to/some.pem
 user rob
 host 128.199.170.128 128.199.244.193
 src build/
@@ -13,6 +14,7 @@ post-deploy /var/www/html/bin/update.sh && /var/www/html/bin/update.prod.sh
 umask 002
 
 [stage]
+key /path/to/some.pem
 host jimmy@128.199.170.128 jimmy@128.199.244.193
 src build/
 path /var/www/html
@@ -32,6 +34,14 @@ It is specified like `[prod]` or `[stage]` in the sample above.
 It has to be surrounded with brackets.  
 
 ## Directives
+
+### key (optional)
+
+Path to identity file used by `ssh -i`.
+
+```
+key /path/to/some.pem
+```
 
 ### user (optional)
 
