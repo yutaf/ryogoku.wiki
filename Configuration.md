@@ -142,10 +142,3 @@ You can use `&&` operator for multiple commands or scripts.
 ```
 post-deploy /var/www/myapp.com/update.sh && /var/www/myapp.com/update.master.sh
 ```
-
-### build_in_current_dir (optional)
-
-**NOTICE : This brings destructive changes to your local repository.**  
-If you set this directive like `build_in_current_dir yes`, deployment source will be build in the current directory, not in the temporary cloned directory.  
-`--build-in-current-dir` option does the same.  
-The use case I think is like deploying sources jenkins build when it catches pull requests.  
