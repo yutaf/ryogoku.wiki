@@ -1,4 +1,4 @@
-First of all, we move to the git working directory to deploy.  
+Move to your git repository which you want to deploy.  
 
 ```
 $ cd ~/Dropbox/develop/tools/sample-app/
@@ -32,22 +32,25 @@ We are going to edit these files.
 We specify deployment settings by this file.  
 Please read [[Configuration]] for further details about it.  
 
-At first `env` is supplied temporarily and `directive` fields are blank.  
+It initially has sample content like below and you need to update it.  
 
 ```
 [env]
 user 
 host 
+key 
+port 
 src 
 path 
 ref 
 rsync-option 
 pre-rsync 
+pre-deploy 
 post-deploy 
 umask 
 ```
 
-Let's revise and fill in it.  
+Let's update it.  
 
 ```
 [stage]
